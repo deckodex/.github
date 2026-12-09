@@ -13,7 +13,8 @@ Card databases, deck builders, tournament meta and prices at [deckodex.com](http
 - [Gundam Card Game](https://deckodex.com/gundam): cards, GD07 spoilers, meta tier lists and prices
 - [Naruto Card Game](https://deckodex.com/naruto): cards, glossary and deck builder
 
-### Data & API
+### Repositories & API
 - [`deckodex/tcg-data`](https://github.com/deckodex/tcg-data): weekly JSON, CSV and JSONL snapshots plus [npm](https://www.npmjs.com/package/@deckodex/tcg-data), [JSR](https://jsr.io/@deckodex/tcg-data), [PyPI](https://pypi.org/project/deckodex/) and [Hugging Face](https://huggingface.co/datasets/Deckodex/tcg-cards) packages
+- [`deckodex/tcg-discord-bot`](https://github.com/deckodex/tcg-discord-bot): self-hosted Discord lookup bot template (TypeScript & Python) using `@deckodex/tcg-data` and `deckodex`
 - [`deckodex/deckodex-mcp`](https://github.com/deckodex/deckodex-mcp): remote MCP connector (`https://deckodex.com/mcp`) for Claude, ChatGPT and Cursor ([setup guide](https://deckodex.com/assistant))
 - [Public API](https://deckodex.com/developers): read-only JSON endpoints (`CORS: *`, cached hourly) at `https://deckodex.com/api/v1/games`
