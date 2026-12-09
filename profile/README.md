@@ -15,5 +15,5 @@ Card databases, deck builders, tournament meta and prices at [deckodex.com](http
 
 ### Data & API
 - [`deckodex/tcg-data`](https://github.com/deckodex/tcg-data): weekly JSON, CSV and JSONL snapshots plus [npm](https://www.npmjs.com/package/@deckodex/tcg-data), [JSR](https://jsr.io/@deckodex/tcg-data), [PyPI](https://pypi.org/project/deckodex/) and [Hugging Face](https://huggingface.co/datasets/Deckodex/tcg-cards) packages
+- [`deckodex/deckodex-mcp`](https://github.com/deckodex/deckodex-mcp): remote MCP connector (`https://deckodex.com/mcp`) for Claude, ChatGPT and Cursor ([setup guide](https://deckodex.com/assistant))
 - [Public API](https://deckodex.com/developers): read-only JSON endpoints (`CORS: *`, cached hourly) at `https://deckodex.com/api/v1/games`
-- [MCP connector](https://deckodex.com/assistant): query cards, prices and meta from Claude, ChatGPT or Cursor
